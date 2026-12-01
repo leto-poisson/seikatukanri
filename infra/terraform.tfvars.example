@@ -1,0 +1,4 @@
+# このファイルを terraform.tfvars にコピーして値を入れる（terraform.tfvars は Git に入れない）
+sync_token      = "ここに openssl rand -hex 24 の結果"
+allowed_origins = ["https://ユーザー名.github.io"]
+alert_email     = "you@example.com"

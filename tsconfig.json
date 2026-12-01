@@ -1,0 +1,13 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true
+  },
+  "exclude": [
+    "**/*.test.ts",
+    "server",
+    "infra",
+    "dist",
+    "node_modules"
+  ]
+}

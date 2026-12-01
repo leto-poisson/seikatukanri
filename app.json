@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "生活ログ",
+    "slug": "seikatsu-log",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.seikatsulog"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "output": "single",
+      "name": "生活ログ",
+      "shortName": "生活ログ",
+      "themeColor": "#1f2a37",
+      "backgroundColor": "#1f2a37"
+    },
+    "plugins": [
+      "@react-native-community/datetimepicker",
+      "expo-sharing",
+      [
+        "expo-notifications",
+        {}
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "ToDoに写真を添付するために使います",
+          "cameraPermission": false
+        }
+      ]
+    ],
+    "scheme": "seikatsu"
+  }
+}
